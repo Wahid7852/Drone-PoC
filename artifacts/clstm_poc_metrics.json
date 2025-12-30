@@ -1,0 +1,21 @@
+{
+  "clstm": {
+    "device": "cpu",
+    "test_loss": 0.6802658438682556,
+    "test_roc_auc": 0.9254727474972191,
+    "test_accuracy": 0.5166666666666667,
+    "test_precision_attack": 0.5166666666666667,
+    "test_recall_attack": 1.0,
+    "test_f1_attack": 0.6813186813186813
+  },
+  "lstm": {
+    "device": "cpu",
+    "test_loss": 0.6200563311576843,
+    "test_roc_auc": 0.9621802002224694,
+    "test_accuracy": 0.8666666666666667,
+    "test_precision_attack": 0.96,
+    "test_recall_attack": 0.7741935483870968,
+    "test_f1_attack": 0.8571428571428571
+  },
+  "delta_auc_clstm_minus_lstm": -0.036707452725250334
+}

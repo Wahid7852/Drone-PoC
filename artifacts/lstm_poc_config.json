@@ -1,0 +1,14 @@
+{
+  "seed": 7,
+  "seq_len": 30,
+  "n_features": 5,
+  "n_normal": 300,
+  "n_attack": 300,
+  "hidden_size": 32,
+  "num_layers": 1,
+  "dropout": 0.1,
+  "batch_size": 64,
+  "epochs": 3,
+  "lr": 0.001,
+  "weight_decay": 0.0001
+}

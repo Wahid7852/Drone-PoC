@@ -1,0 +1,563 @@
+[
+  {
+    "file": "Research Paper\\Drone 1.pdf",
+    "pages": 28,
+    "hits": [
+      {
+        "term": "uav",
+        "count": 349,
+        "snippets": [
+          "Advancing UAV Security with Artificial Intelligence: A Comprehensive Survey of Techniques and Future Directions F",
+          "ls, systeMs, aRtificial Intelligence and neTworkS), Sfax University, Tunisia ARTICLE INFO Keywords: UAV, Security, Artificial Intelligence, AI-basedUAV,MachineLearning,Deep Learning, Reinforcement Learni",
+          "S), Sfax University, Tunisia ARTICLE INFO Keywords: UAV, Security, Artificial Intelligence, AI-basedUAV,MachineLearning,Deep Learning, Reinforcement Learning. ABSTRACT UnmannedAerialVehicles(UAVs)havebec",
+          "AI-basedUAV,MachineLearning,Deep Learning, Reinforcement Learning. ABSTRACT UnmannedAerialVehicles(UAVs)havebecomeanintegralpartofmodernsmartcitiesandsystems. However, the proliferation of UAVs has also",
+          "lVehicles(UAVs)havebecomeanintegralpartofmodernsmartcitiesandsystems. However, the proliferation of UAVs has also brought a significant security concern. Therefore, UAVs security has attracted the intere",
+          "ems. However, the proliferation of UAVs has also brought a significant security concern. Therefore, UAVs security has attracted the interest of researchers in the field. To safeguard these leading device"
+        ]
+      },
+      {
+        "term": "fanet",
+        "count": 4,
+        "snippets": [
+          "[2] in a dynamic environment. In- deed, Mobile Ad-Hoc NETwork (MANET) [3], Flying Ad- Hoc NETwork (FANET) [4], and UAV Ad-Hoc NETwork (UAANET)[5]arethecommonterminologiesforWANET- based wireless networks.",
+          "al environment [6] makes the network topology different from MANETs and VANETs [7]. Addi- tionally, FANETs have a lower node density than other ad hoc networks since they have the potential for an extended",
+          "than other ad hoc networks since they have the potential for an extended flight area. As a result, FANETs have emerged and have recently acquired importance as a research area. Recent ad- vancementsinUAVs",
+          "ility for resource-constrained UAVs. The utilization of RNN algo- rithmsforlocalintrusiondetectioninFANETs,asdiscussed in[81],presentsanintriguingprospect.However,thepracti- cal implications and scalabilit"
+        ]
+      },
+      {
+        "term": "ids",
+        "count": 2,
+        "snippets": [
+          "\"UAV protection\" • \"Securitythreats\"OR\"Attacks\"AND\"UAVdefense\" • \"Intrusion detection systems\" OR \"IDS\" AND \"UAV security\" • \"Fault detection\" OR \"Fault diagnosis\" AND \"UAV protection\" • \"Cybersecurity\"",
+          "ive problems. The authors discussed the unresolved issues and future implica- tions. This resource aids researchers in addressing complex challenges and implementing robust FL systems against adversaries"
+        ]
+      },
+      {
+        "term": "intrusion",
+        "count": 8,
+        "snippets": [
+          "calledUAV-to-GCS. Consequently, the network is fundamentally susceptible to intentional attacks and intrusion due to the wireless UAV connection [22]. Attackers have placed themselves on the UAVs devices and t",
+          "ty\" • \"Deep learning\" OR \"DL\" AND \"UAV protection\" • \"Securitythreats\"OR\"Attacks\"AND\"UAVdefense\" • \"Intrusion detection systems\" OR \"IDS\" AND \"UAV security\" • \"Fault detection\" OR \"Fault diagnosis\" AND \"UAV pr",
+          "eir purported suitability for resource-constrained UAVs. The utilization of RNN algo- rithmsforlocalintrusiondetectioninFANETs,asdiscussed in[81],presentsanintriguingprospect.However,thepracti- cal implication",
+          "systems. Message manipulation, dis- ruption of communication. Message validation, integrity checks, intrusion detection systems. Eavesdropping At- tack Communication Links Lackofsecurecommunication channels fo",
+          "uption, nodes switching between malicious and normal behavior. Trust mechanisms, behavior analysis, intrusion detection. FID Attack GPS System Lack of GPS signal authenti- cation in UAV systems. Manipulated UA",
+          "efficiencyofDRL across diverse scenarios, including adapting to dynamic en- vironmental conditions, intrusion detection, and improving overall network security. UAV-assisted FL reduces network congestionandpri"
+        ]
+      },
+      {
+        "term": "lstm",
+        "count": 1,
+        "snippets": [
+          "nsist of feature extraction and classification components. RNNs, especially Long Short-Term Memory (LSTM) networks, are suitable for sequential data processing, such as time-series data and natural langua"
+        ]
+      },
+      {
+        "term": "blockchain",
+        "count": 1,
+        "snippets": [
+          "heir functionality services for swarm UAVs [42]. The 6G network technology incorporatesAI/ML,IoT,andblockchaintodevelopahighly reliable, intelligent, secure, and accessible UAV network. Thus, these various UAV-"
+        ]
+      },
+      {
+        "term": "authentication",
+        "count": 13,
+        "snippets": [
+          "equency hopping, sig- nal filtering, and interference detection. Spoofing Attack GPS System Lack of authentication mech- anisms in UAV GPS systems. Misleading drone behavior, deviation from intended path. GPS signa",
+          "ech- anisms in UAV GPS systems. Misleading drone behavior, deviation from intended path. GPS signal authentication, anti-spoofing technology. Data Interception Attack Data Transmission Lack of encryption, insecure",
+          "s, network monitoring. Black hole Attack NetworkRout- ing Misleading routing informa- tion, lack of authentication in UAV routing systems. Data loss, routing disruptions. Authentication of routing in- formation, an",
+          "uting informa- tion, lack of authentication in UAV routing systems. Data loss, routing disruptions. Authentication of routing in- formation, anomaly detection. Grey Hole Attack Network Nodes Malicious nodes in UAV",
+          "PS signal authenti- cation in UAV systems. Manipulated UAV direction, data interception. GPS signal authentication, anti-spoofing technology. Replay Attack Data Transmission Lack of message freshness checks in UAV",
+          "ion signals in UAV GPS systems. Deviation from intended flight path, mission compromise. GPS signal authentication, anti-spoofing technology. Frequency Jamming Communication Signals Lack of signal interference de-"
+        ]
+      },
+      {
+        "term": "access control",
+        "count": 1,
+        "snippets": [
+          "o UAV systems. These include biometric authentication, se- cure certificates, and strict role-based access controls to restrict system access to authorized users only. • Resource Allocation Challenge: In distribute"
+        ]
+      },
+      {
+        "term": "jamming",
+        "count": 15,
+        "snippets": [
+          "Effects, and Countermeasures Attack Type Attacked Entity System Limitations Effects Countermeasures Jamming Attack RF Signals Disruption of UAV commu- nication and navigation sys- tems. Loss of control, navi",
+          "ded flight path, mission compromise. GPS signal authentication, anti-spoofing technology. Frequency Jamming Communication Signals Lack of signal interference de- tection in UAV communica- tion systems. Disru",
+          "ed UAV cybersecurity threats that are listed in Tables 4 and 6 are explained below: UAVs Attacks: • JammingAttack:[103]Thisisthesecondmostcom- mon type of attack, with three related identified sub- types: GP",
+          "tack:[103]Thisisthesecondmostcom- mon type of attack, with three related identified sub- types: GPS Jamming, Control Stream Jamming, and Data Stream Jamming. Attackers hunt and emit sig- nals that interfere",
+          "dmostcom- mon type of attack, with three related identified sub- types: GPS Jamming, Control Stream Jamming, and Data Stream Jamming. Attackers hunt and emit sig- nals that interfere with Radio Frequency (RF",
+          "ack, with three related identified sub- types: GPS Jamming, Control Stream Jamming, and Data Stream Jamming. Attackers hunt and emit sig- nals that interfere with Radio Frequency (RF) signals inthesamefreque"
+        ]
+      },
+      {
+        "term": "spoofing",
+        "count": 13,
+        "snippets": [
+          "r- rors, mission failure. Signal frequency hopping, sig- nal filtering, and interference detection. Spoofing Attack GPS System Lack of authentication mech- anisms in UAV GPS systems. Misleading drone behavior",
+          "S systems. Misleading drone behavior, deviation from intended path. GPS signal authentication, anti-spoofing technology. Data Interception Attack Data Transmission Lack of encryption, insecure data handling d",
+          "ation in UAV systems. Manipulated UAV direction, data interception. GPS signal authentication, anti-spoofing technology. Replay Attack Data Transmission Lack of message freshness checks in UAV communica- tion",
+          "ca- tion. Data tampering, message du- plication. Message freshness checks, se- cure timestamps. GPS Spoofing GPS System Vulnerable to false location signals in UAV GPS systems. Deviation from intended flight",
+          "S systems. Deviation from intended flight path, mission compromise. GPS signal authentication, anti-spoofing technology. Frequency Jamming Communication Signals Lack of signal interference de- tection in UAV",
+          "hannels. However, the exclusion of other potential vulnerabilities, such as physical attacks or GPS spoofing, raises questions about the comprehensiveness of the security framework. Moreover, a recent paper b"
+        ]
+      },
+      {
+        "term": "replay",
+        "count": 4,
+        "snippets": [
+          "Manipulated UAV direction, data interception. GPS signal authentication, anti-spoofing technology. Replay Attack Data Transmission Lack of message freshness checks in UAV communica- tion. Data tampering, m",
+          "to Elsevier Page 15 of 27 Short Title of the Article UAV Attacks Physical Damage Intercept Attacks Replay Attack Signal Interception Physical Attacks Communication Attacks Software Attacks Network AttacksI",
+          "outing tables, leading to packet loss due to routing errors and a decreased packet delivery rate. • Replay Attack: [114] A Replay attack is similar to a DoS attack, where valid data transmissions are in- te",
+          "to packet loss due to routing errors and a decreased packet delivery rate. • Replay Attack: [114] A Replay attack is similar to a DoS attack, where valid data transmissions are in- tercepted or delayed, res"
+        ]
+      },
+      {
+        "term": "ddos",
+        "count": 4,
+        "snippets": [
+          "ca- tion. Unauthorized data access, pri- vacy breach. Secure communication proto- cols, encryption. DDoS Attack Communication Infrastructure Limited network capacity, lack of traffic filtering in UAV com-",
+          "acking Malware and Virus Attacks Man-in-the-Middle AttacksHijacking Distributed Denial of Service (DDoS) AttackSybil Attack Blackhole Attack Grey Hole Attack UAV Vulnerabilities Communication Vulnerabili",
+          "UAVs Cybersecurity threats model: Vulnerabilities and Attacks Taxonomy • DistributedDenialofService(DDoS)Attack :[109] DDoS attacks are direct attacks on UAV availability during missions. Attackers send e",
+          "threats model: Vulnerabilities and Attacks Taxonomy • DistributedDenialofService(DDoS)Attack :[109] DDoS attacks are direct attacks on UAV availability during missions. Attackers send excessive requests a"
+        ]
+      },
+      {
+        "term": "collision avoidance",
+        "count": 2,
+        "snippets": [
+          "fortunate occurrence. In order to mitigate the risk of such collisions, UAVs rely on implementing a Collision Avoidance System (CAS) [124]. Regrettably, the absence of inherent security features within these systems mak",
+          "l- laboration Inevitable collisions dur- ing multi-UAV tasks. Damage to UAVs, mission dis- ruption. Collision Avoidance System (CAS), improved collision prevention. Hardware Fail- ure UAV Components Motor breakdowns, li"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "Research Paper\\Drone 2.pdf",
+    "pages": 14,
+    "hits": [
+      {
+        "term": "uav",
+        "count": 264,
+        "snippets": [
+          "sity, Liyari, Pakistan a r t i c l e i n f o Keywords: Artiﬁcial intelligence Machine learning UAVS Human AI Communication security Object Detection Remote Sensing a b s t r a c t Unmanned Aer",
+          "ommunication security Object Detection Remote Sensing a b s t r a c t Unmanned Aerial Vehicles (UAVs) have become increasingly popular in recent years, with a wide range of applications in areas suc",
+          "ecent years, with a wide range of applications in areas such as surveying, delivery, and security. UAV technology plays an important role in human life. Integrating Artiﬁcial Intelligence (AI) techniqu",
+          "ogy plays an important role in human life. Integrating Artiﬁcial Intelligence (AI) techniques into UAVs can sig- niﬁcantly enhance their capabilities and performance. After the integration of AI in UAV",
+          "UAVs can sig- niﬁcantly enhance their capabilities and performance. After the integration of AI in UAVs, their eﬃciency can be improved. It can automatically detect any object and highlight those objec",
+          "ght those objects with detailed information using AI. In most of the security surveillance places, UAV technology is beneﬁcial. In this paper, we comprehensively reviewed the most widely used UAV commu"
+        ]
+      },
+      {
+        "term": "intrusion",
+        "count": 3,
+        "snippets": [
+          "ys are only known to authorized parties, which prevents unauthorized access to the UAV’s data. The intrusion detection system proposed by teng [ 62 ] uses machine learning techniques to detect and respond to",
+          ", Imaging Sens. Unmanned Aircraft Syst. 2 (2020) 6 . [52] G. Thamilarasu, A. Odesile, A. Hoang, An intrusion detection system for internet of medical things, IEEe Access. 8 (2020) 181560–181576 . [53] N.A. K",
+          "nol. 68 (11) (2019) 11309–11322 . [61] G. Choudhary, V. Sharma, I. You, K. Yim, R. Chen, J.H. Cho, Intrusion detection systems for networked unmanned aerial vehicles: a survey, in: 2018 14th International Wi"
+        ]
+      },
+      {
+        "term": "blockchain",
+        "count": 7,
+        "snippets": [
+          "r in real time. Furthermore, Tezza [ 89 ] proposed a smart key management system for UAVs that uses blockchain technology. The proposed system ensures the secure and eﬃcient exchange of keys between UAVs and G",
+          "it is important to thoroughly examine the integration between asynchronous federated learning and blockchain to avoid these potential security concerns [ 101 , 102 ]. 8. Meeting the requirement of a latency",
+          ". Things. J. 6 (2) (2018) 3572–3584 . [60] X. Li, Y. Wang, P. Vijayakumar, D. He, N. Kumar, J. Ma, Blockchain-based mutual-healing group key distribution scheme in unmanned aerial vehicles ad-hoc network, IEE",
+          "2019 IEEE Globecom Workshops (GC Wkshps), IEEE, 2019, pp. 1–6 . [88] A. Islam, S.Y. Shin, BUAV: a blockchain based secure UAV-assisted data acquisition scheme in Internet of Things, J. Commun. Networks 21 (5)",
+          "024)128–141 [100] A.A. Laghari, A.A. Khan, R. Alkanhel, H. Elmannai, S. Bourouis, Lightweight-BIoV: blockchain distributed ledger technology (BDLT) for internet of vehicles (IoVs), Electron. (Basel) 12 (3) (20",
+          ". A. Mikhaylov, A drone-based data management and optimization using metaheuristic algorithms and blockchain smart contracts in a secure fog environment, Comput. Electr. Eng. 102 (2022) 108234 . [104] A.A. K"
+        ]
+      },
+      {
+        "term": "authentication",
+        "count": 9,
+        "snippets": [
+          "attacks or man-in-the-middle attacks. To address this, UAV communication protocols should include authentication mechanisms, such as digital signatures or certiﬁcates, to verify the identity of the sender and re",
+          "rity aspects [ 57 ]. Feature Wi-Fi Zigbee LoRaWAN Encryption WPA2, WPA3 AES-128 AES-128, AES-256 Authentication WPA2, WPA3 Pre-shared keys, Certiﬁcates Pre-shared keys, Certiﬁcates Conﬁdentiality High High High",
+          "gbee uses AES-128 encryption to protect data and supports both pre-shared keys and certiﬁcates for authentication, providing high conﬁdentiality and integrity. • LoRaWAN supports AES-128 and AES-256 encryption an",
+          "• LoRaWAN supports AES-128 and AES-256 encryption and provides pre-shared keys and certiﬁcates for authentication. This protocol provides high conﬁdentiality and integrity. Fig. 2. Components of Remote monitoring",
+          "mitting, and analyzing data from remote locations. Li [ 60 ] proposed an end-to-end encryption and authentication protocol for UAVs using the Transport Layer Security (TLS) protocol. The proposed protocol provide",
+          "for UAVs using the Transport Layer Security (TLS) protocol. The proposed protocol provides mutual authentication between the UAV and GCS, which ensures that only authorized parties can access the UAV’s data. Cho"
+        ]
+      },
+      {
+        "term": "access control",
+        "count": 2,
+        "snippets": [
+          "The proposed system can detect real-time attacks, ensuring that the UAV’s data remains secure. The access control system proposed by Rathnayake [ 63 ] uses a biometric authentication technique to authenticate the",
+          "s this, UAVs should be equipped with robust security mechanisms, such as encryption, ﬁrewalls, and access controls, to prevent unauthorized access and protect sensitive information [ 69 ]. Reliability is another"
+        ]
+      },
+      {
+        "term": "smart contract",
+        "count": 1,
+        "snippets": [
+          "ylov, A drone-based data management and optimization using metaheuristic algorithms and blockchain smart contracts in a secure fog environment, Comput. Electr. Eng. 102 (2022) 108234 . [104] A.A. Khan, A.A. Lagha"
+        ]
+      },
+      {
+        "term": "jamming",
+        "count": 1,
+        "snippets": [
+          "of the communication. Another challenge is the susceptibility of wireless communication systems to jamming and interference, which can compromise communication security. Moreover, UAVs’ limited processing"
+        ]
+      },
+      {
+        "term": "collision avoidance",
+        "count": 1,
+        "snippets": [
+          "These vehicles use AI systems to assist human drivers in performing tasks such as lane detection, collision avoidance, and adaptive cruise control. These AI systems use various sensors and algorithms to detect and in"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "Research Paper\\Drone 3.pdf",
+    "pages": 40,
+    "hits": [
+      {
+        "term": "uav",
+        "count": 3,
+        "snippets": [
+          "lysis with simulations, will be beneficial for researchers. 5 TABLE II OUTLINE OF RECENT SURVEYS ON UAV SECURITY Reference Year Taxonomy of Attacks Description of Content [21] 2016 by ad hoc networks; Se",
+          "of attacks targeting UA Vs, commu- nication layers, and communication architecture in Figure 4. A. UAV In this section, we primarily focus on attacks targeting UA Vs, which are core components of FANETs",
+          "ent with the attack surface analysis, focusing on two key groups: UA V and Communication Layers. 1) UAV: This section is classified under hardware, sensor, and software-level prevention methods, which mi"
+        ]
+      },
+      {
+        "term": "fanet",
+        "count": 90,
+        "snippets": [
+          "1 A Survey of Security in UA Vs and FANETs: Issues, Threats, Analysis of Attacks, and Solutions Ozlem Ceviz* , Sevil Sen*, Pinar Sadioglu WIS",
+          "vide a comprehensive perspective on security within the domain of UA Vs and Flying Ad Hoc Networks (FANETs). Our approach incorporates attack surface analysis and aligns it with the identification of poten",
+          "eventive and detection strategies. Our primary focus centers on the security challenges inherent to FANETs, acknowledging their susceptibility to insider threats due to their decentralized and dynamic natu",
+          "deeper understanding of these challenges, we simulate and analyze four distinct routing attacks on FANETs, using realistic parameters to evaluate their impact. Hence, this study transcends a standard revi",
+          "future endeavors in this field. Index Terms—Unmanned aerial vehicle (UA V), Flying ad-hoc network (FANET), Security, Cryptography, Intrusion Detection, Attack Analysis I. I NTRODUCTION U NMANNED aerial ve",
+          "c Networks (V ANETs). For that reason, a new type of ad hoc networks called Flying Ad hoc Networks (FANETs) has emerged and has become a popular area of research areas in recent years [11]. In addition to"
+        ]
+      },
+      {
+        "term": "ids",
+        "count": 2,
+        "snippets": [
+          "itioning Stations SDR Software-defined Radio HIS Human Immune System SOP Secrecy Outage Probability IDS Intrusion Detection System SSI Signal Strength Intensity IMU Inertial Measurement Unit SVM Support",
+          "igital twins enhance security, they may also introduce new vulnerabilities. Similarly, although AI aids in discovering complex characteris- tics of FANETs, adversarial attacks against AI-based systems [6"
+        ]
+      },
+      {
+        "term": "intrusion",
+        "count": 4,
+        "snippets": [
+          "Index Terms—Unmanned aerial vehicle (UA V), Flying ad-hoc network (FANET), Security, Cryptography, Intrusion Detection, Attack Analysis I. I NTRODUCTION U NMANNED aerial vehicles (UA Vs) are aircraft capable",
+          "ance, and data forwarding. For security countermeasures, cryptography- and trust-based systems, and intrusion detection systems were discussed. Similarly, the vulnerabilities of UA V communica- tion systems, t",
+          "ning Stations SDR Software-defined Radio HIS Human Immune System SOP Secrecy Outage Probability IDS Intrusion Detection System SSI Signal Strength Intensity IMU Inertial Measurement Unit SVM Support Vector Mac",
+          "collaborative security solutions [42]. Nodes in these dense networks are better equipped to detect intrusions locally and collaborate with neighbors to address insufficient local detection, enhancing overall"
+        ]
+      },
+      {
+        "term": "blockchain",
+        "count": 4,
+        "snippets": [
+          "of different UA V applications is presented. The authors discuss applications of machine learning, blockchain, and SDN-based approaches to provide the security of UA Vs only, not FANETs. In [29]–[31], the secu",
+          "tion raises security issues and implies a need for trust between all nodes in the system. While the blockchain technology is a promising alternative for providing decentralization, depending on how it is used,",
+          "as significant latency, throughput, and block size [50], [51]. Moreover, the use and deployment of blockchain in UA Vs with energy, computation, data storage resource constraints needs further examination. G.",
+          "grity and resilience of FANETs. E. Emerging Technologies Emerging technologies such as 5G, 6G [60], blockchain [61], digital twin [62] are essential for improving communica- tion, trust mechanisms, and decision"
+        ]
+      },
+      {
+        "term": "authentication",
+        "count": 4,
+        "snippets": [
+          "cific classification, some attacks against UA Vs are covered such as DoS, man-in-the-middle, and de-authentication, and how these attacks exploit the vulnerabilities of different UA V applications is presented. The",
+          "d assess UA V security risks across various attack vectors. This approach integrates discussions on authentication techniques, physical layer security, and covert communication, providing a unified framework to und",
+          "yload - Intelligent [33] 2024 by classification; Security requirements, - Confidentiality-Integrity-Authentication threads and measures -Availability-Privacy-Non-repudiation Our Study 2024 by attack surface analysi",
+          "stem at all. These preventative measures are typically provided through traditional methods such as authentication, encryption, and secure routing protocols. However there is often a trade-off to be managed between"
+        ]
+      },
+      {
+        "term": "access control",
+        "count": 2,
+        "snippets": [
+          "ression UA Vs Unmanned Aerial Vehicles LTE Long-Term Evolution UDP User Datagram Protocol MAC Media Access Control V ANETs Vehicular Ad hoc Networks MANETs Mobile Ad hoc Networks Wi-Fi Wireless Fidelity MEC Mobile",
+          "topology. Such techniques are essential for establishing trusted communication channels, enforcing access control policies, and validating the identity of UA Vs within a networked environment. Inaccurate or compro"
+        ]
+      },
+      {
+        "term": "jamming",
+        "count": 33,
+        "snippets": [
+          "ed UA V locations, resulting in various security threats. Furthermore, the rise of GPS spoofing and jamming attacks amplifies these risks, as they can maliciously alter the latitude and longitude information",
+          "GBSs significantly expands the attack surface. UA Vs are susceptible to various threats like signal jamming, physical tampering, and communication interception. Similarly, GBSs, serving as central data colle",
+          "Vs. Additionally, the reliance on wireless communication makes UA Vs particularly suscepti- ble to jamming attacks, where adversaries can disrupt commu- nication by broadcasting interference on the communic",
+          "shed. To elaborate on sensor-based attacks, we categorize them into two types: spoofing attacks and jamming attacks. Fig. 5. An exemplar GPS spoofing attack Spoofing Attacks: In a passive spoofing attack, da",
+          "ght route, display unpredictable behavior, or even interrupt communication from the remote control. Jamming Attacks: Jamming attacks utilize jamming equip- ment to interrupt sensor signals, hence completely",
+          "y unpredictable behavior, or even interrupt communication from the remote control. Jamming Attacks: Jamming attacks utilize jamming equip- ment to interrupt sensor signals, hence completely preventing the ta"
+        ]
+      },
+      {
+        "term": "spoofing",
+        "count": 9,
+        "snippets": [
+          "fied or spoofed UA V locations, resulting in various security threats. Furthermore, the rise of GPS spoofing and jamming attacks amplifies these risks, as they can maliciously alter the latitude and longitude",
+          "lost balance and crashed. To elaborate on sensor-based attacks, we categorize them into two types: spoofing attacks and jamming attacks. Fig. 5. An exemplar GPS spoofing attack Spoofing Attacks: In a passive",
+          "s, we categorize them into two types: spoofing attacks and jamming attacks. Fig. 5. An exemplar GPS spoofing attack Spoofing Attacks: In a passive spoofing attack, data is captured and eavesdropped without af",
+          "them into two types: spoofing attacks and jamming attacks. Fig. 5. An exemplar GPS spoofing attack Spoofing Attacks: In a passive spoofing attack, data is captured and eavesdropped without affecting the UA V",
+          "attacks and jamming attacks. Fig. 5. An exemplar GPS spoofing attack Spoofing Attacks: In a passive spoofing attack, data is captured and eavesdropped without affecting the UA V system, whilst in an active at",
+          "previously planned UA V behaviors in order to assume control of the device. The most commonly used spoofing attacks involve GPS spoofing, in which fake GPS data is sent from a malicious device in order to fo"
+        ]
+      },
+      {
+        "term": "replay",
+        "count": 2,
+        "snippets": [
+          "hanism, since the control packets are broadcast in this phase in many reactive routing protocols. • Replay Attacks: This is a DoS attack that re-sends out- dated but legitimate data in order to slow down an",
+          "rrupt communication. Attacks on Traffic: These attacks target the dropping, mod- ifying, forging or replaying of data packets. A malicious node may also then perform additional attacks using the data captur"
+        ]
+      },
+      {
+        "term": "ddos",
+        "count": 1,
+        "snippets": [
+          "Curve PCA Principal Component Analysis CNN Convolutional Neural Networks PCB Printed Circuit Board DDoS Distributed-denial of Service PDR Packet Delivery Ratio DNN Deep Neural Network PLS Physical-Layer"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "Research Paper\\Drone 4.pdf",
+    "pages": 17,
+    "hits": [
+      {
+        "term": "uav",
+        "count": 25,
+        "snippets": [
+          "navigation services, making them versatile tools for various applications. Unmanned aerial vehicle (UAV) communication networks and smart grid communication protocols share several similarities, particul",
+          "STM), CNN-LSTM, and convolutional long short-term memory (ConvLSTM), in detecting intrusions within UAV communication networks. The study utilizes five diverse and realistic datasets, namely, KDD Cup-99,",
+          "he ConvLSTM model consistently achieves an accuracy of 99.99%, showcasing its potential in securing UAVs from cyber threats. By demonstrating its superior performance, this work highlights the importance",
+          "or performance, this work highlights the importance of tailored security mechanisms in safeguarding UAV technology against evolving cyber threats. Ultimately, this research contributes to the growing bod",
+          "t evolving cyber threats. Ultimately, this research contributes to the growing body of knowledge on UAV security, emphasizing the necessity of high-quality datasets and advanced models in ensuring the sa",
+          "f high-quality datasets and advanced models in ensuring the safe, secure, and reliable operation of UAV systems across various industries. KEYWORDS smart grid, unmanned aerial vehicles, communication sec"
+        ]
+      },
+      {
+        "term": "ids",
+        "count": 45,
+        "snippets": [
+          "ks. The study utilizes five diverse and realistic datasets, namely, KDD Cup-99, NSL-KDD, WSN-DS, CICIDS 2017, and Drone, to simulate real-world intrusion scenarios. Notably, the ConvLSTM model consistent",
+          "ul patterns from complex datasets, making them a compelling choice for intrusion detection systems (IDSs) (Alsubai et al., 2024; Umer et al., 2022). Cyberphysical systems (CPSs) represent a class of syst",
+          "models such as CNN, LSTM, CNN-LSTM, and convolutional long short-term memory (ConvLSTM) in applying IDS for UA Vs. • The proposed model is evaluated with five real-life and different datasets: KDD Cup-99",
+          "osed model is evaluated with five real-life and different datasets: KDD Cup-99, NSL-KDD, WSN-DS, CICIDS 2017, and Drone. Such inclusive dataset selection enables this model to be evaluated under differen",
+          "ction, improving feature usage and computational efficiency. Donkol et al. (2023) proposed a hybrid IDS combining LPPSO and LSTM-RNN, yielding high detection accuracy and reducing the false Frontiers in",
+          "n.org Alharthi 10.3389/fenrg.2024.1491332 alarm rate. W ang et al. (2022)introduced an unsupervised IDS using autoencoders and isolation forest but faced challenges in detecting certain attacks. Mbow et"
+        ]
+      },
+      {
+        "term": "intrusion",
+        "count": 74,
+        "snippets": [
+          "Enhancing unmanned aerial vehicle and smart grid communication security using a ConvLSTM model for intrusion detection. Front. Energy Res. 12:1491332. doi: 10.3389/fenrg.2024.1491332 COPYRIGHT © 2024 Alharthi",
+          "Enhancing unmanned aerial vehicle and smart grid communication security using a ConvLSTM model for intrusion detection Raed Alharthi* Department of Computer Science and Engineering, University of Hafr Al-Bati",
+          "rt- term memory (LSTM), CNN-LSTM, and convolutional long short-term memory (ConvLSTM), in detecting intrusions within UAV communication networks. The study utilizes five diverse and realistic datasets, namely,",
+          "istic datasets, namely, KDD Cup-99, NSL-KDD, WSN-DS, CICIDS 2017, and Drone, to simulate real-world intrusion scenarios. Notably, the ConvLSTM model consistently achieves an accuracy of 99.99%, showcasing its",
+          "s across various industries. KEYWORDS smart grid, unmanned aerial vehicles, communication security, intrusion detection, cyber resilience Abbreviations: CNN, convolutional neural network; CPU, central processi",
+          "ryptographic techniques to secure the system data, together with strong authentication measures and intrusion detection systems, are some of the measures that should be taken to fight these threats ( Metke and"
+        ]
+      },
+      {
+        "term": "convlstm",
+        "count": 61,
+        "snippets": [
+          "N Alharthi R (2024) Enhancing unmanned aerial vehicle and smart grid communication security using a ConvLSTM model for intrusion detection. Front. Energy Res. 12:1491332. doi: 10.3389/fenrg.2024.1491332 COPYR",
+          "y with these terms. Enhancing unmanned aerial vehicle and smart grid communication security using a ConvLSTM model for intrusion detection Raed Alharthi* Department of Computer Science and Engineering, Univer",
+          "networks (CNN), long short- term memory (LSTM), CNN-LSTM, and convolutional long short-term memory (ConvLSTM), in detecting intrusions within UAV communication networks. The study utilizes five diverse and re",
+          ", NSL-KDD, WSN-DS, CICIDS 2017, and Drone, to simulate real-world intrusion scenarios. Notably, the ConvLSTM model consistently achieves an accuracy of 99.99%, showcasing its potential in securing UAVs from c",
+          "fferent deep learning models such as CNN, LSTM, CNN-LSTM, and convolutional long short-term memory (ConvLSTM) in applying IDS for UA Vs. • The proposed model is evaluated with five real-life and different dat",
+          "aradigms, thus increasing the applicability and realism of the results. • The authors emphasize the ConvLSTM’ s performance to be better, with an accuracy of 99. 99%, whether on the chosen dataset or other da"
+        ]
+      },
+      {
+        "term": "lstm",
+        "count": 126,
+        "snippets": [
+          "harthi R (2024) Enhancing unmanned aerial vehicle and smart grid communication security using a ConvLSTM model for intrusion detection. Front. Energy Res. 12:1491332. doi: 10.3389/fenrg.2024.1491332 COPYR",
+          "th these terms. Enhancing unmanned aerial vehicle and smart grid communication security using a ConvLSTM model for intrusion detection Raed Alharthi* Department of Computer Science and Engineering, Univer",
+          "ce of deep learning models, including convolutional neural networks (CNN), long short- term memory (LSTM), CNN-LSTM, and convolutional long short-term memory (ConvLSTM), in detecting intrusions within UAV",
+          "learning models, including convolutional neural networks (CNN), long short- term memory (LSTM), CNN-LSTM, and convolutional long short-term memory (ConvLSTM), in detecting intrusions within UAV communicat",
+          "orks (CNN), long short- term memory (LSTM), CNN-LSTM, and convolutional long short-term memory (ConvLSTM), in detecting intrusions within UAV communication networks. The study utilizes five diverse and re",
+          "L-KDD, WSN-DS, CICIDS 2017, and Drone, to simulate real-world intrusion scenarios. Notably, the ConvLSTM model consistently achieves an accuracy of 99.99%, showcasing its potential in securing UAVs from c"
+        ]
+      },
+      {
+        "term": "blockchain",
+        "count": 3,
+        "snippets": [
+          "s. Data collected from sensors within tagged networks and drones are transmitted to a cryptographic blockchain client, ensuring secure storage within a database hosted in the cloud server. 4 Potential cybersecu",
+          "7/j.ijdns.2022.9.009 Bera, B., Saha, S., Das, A. K., Kumar, N., Lorenz, P ., and Alazab, M. (2020). Blockchain-envisioned secure data delivery and collection scheme for 5g-based iot- enabled internet of drones",
+          "2). Exploiting machine learning to detect malicious nodes in intelligent sensor-based systems using blockchain. Wirel. Commun. Mob. Comput. 2022, 1–16. doi:10.1155/2022/7386049 Sapre, S., Ahmadi, P ., and Islam"
+        ]
+      },
+      {
+        "term": "authentication",
+        "count": 10,
+        "snippets": [
+          "re transmitted. The use of cryptographic techniques to secure the system data, together with strong authentication measures and intrusion detection systems, are some of the measures that should be taken to fight th",
+          "cting flaws and vulnerabilities in drones and IoT devices. A few studies have suggested that adding authentication techniques can improve the security of these drone systems. A thorough description of the drone arc",
+          "integrity of drone systems are given in Section 3. In Section 5, the concepts of access control and authentication in relation to drones are presented. Section 6 summarizes the results and discussion. Section 7 sum",
+          "ne-class support vector machines (OC-SVMs) and K-means clustering to detect possible attacks during authentication. The authors also introduced two new methods: one for creating test data from wireless signals and",
+          "network contexts; however, little has been done in the context of drones. In addition, some of the authentication mechanisms stated earlier in this paper may not be applicable to IoT-based drone networks. Therefor",
+          "two systems must have protection as they engage in their communications; this includes encryption, authentication, and intrusion detection (Shiaeles et al., 2012). 5. Scalability: • UA V communication networks: Th"
+        ]
+      },
+      {
+        "term": "access control",
+        "count": 3,
+        "snippets": [
+          "for preserving the integrity of drone systems are given in Section 3. In Section 5, the concepts of access control and authentication in relation to drones are presented. Section 6 summarizes the results and discus",
+          "rones, this study examines a deep learning-based approach for optimizing authentication and gaining access control mechanisms. This research work has primarily addressed cyberphysical systems and UA V threats rathe",
+          "nd Al-Amri, A. (2018). “Internet of things (iot) increasing the necessity to adopt specific type of access control technique, ” in 2018 21st Saudi computer society national computer conference (NCC) , 1–5. doi:10.1"
+        ]
+      },
+      {
+        "term": "jamming",
+        "count": 8,
+        "snippets": [
+          "). They also cut the net energy consumption of the IoD network by improving drone transmission and jamming features, as well as through the utilization of energy scavenging mechanisms for wireless charging",
+          "idered to address this problem. The paper by Xiao et al. (2018) presents the development of an anti-jamming system for UA Vs employing a game-theoretic method together with reinforcement learning that is dif",
+          "very much interfered with by jammers and shift the OBU signal to RSUs that experience little or no jamming at all. Their simulation findings demonstrated that their technique could indeed reduce the BER of",
+          "20) DoS, R2L, U2R, and Probe Stacked ensemble model NSL-KDD Accuracy score 91.06% Tao et al. (2021) Jamming attacks Deep reinforcement learning NSL-KDD Real UA V data detection in terms of time slots W ang e",
+          "2017), dynamic selection (Talaei Khoei et al., 2022), and K-learning model (Shafique et al., 2021) Jamming attacks Q-learning ( Gupta et al., 2022; Sajid et al., 2022), and DQN (Thanh et al., 2022) Communic",
+          "vacy challenges: • UA V communication networks: UA Vs are subject to various cyber threats, such as jamming, spoofing, and unauthorized access. Security of the communication network must be ensured, as adver"
+        ]
+      },
+      {
+        "term": "spoofing",
+        "count": 12,
+        "snippets": [
+          "uses and malware, message and route forging or manipulation, routing attacks, and UA V hijacking or spoofing ( Abro et al., 2022 ). In the recent past, machine learning-based methods have been used to develop",
+          "rchers applied a supervised learning approach through the deep neural networks (DNNs) to detect GPS spoofing. Using feature engineering, the authors decided that only the signal- to-noise ratio and the Dopple",
+          "9; Guerber et al., 2021; Aboueleneen et al., 2023). The techniques to identify threats, such as GPS spoofing, include reinforcement learning and supervised learning with deep neural networks (Manesh et al., 2",
+          "n-Sabatto (2020) DoS, R2L, U2R, and Probe CNN NSL-KDD Accuracy score 99.3% Manesh et al. (2019) GPS spoofing signals ANN Real UA V data Accuracy score 98.3% W ang et al. (2021) DoS, R2L, U2R, W orms, Backdoor",
+          "reats to smart drones. Layer Cybersecurity threat Detection using machine learning Perception layer Spoofing attacks SVM ( Panice et al., 2017), dynamic selection (Talaei Khoei et al., 2022), and K-learning m",
+          "lenges: • UA V communication networks: UA Vs are subject to various cyber threats, such as jamming, spoofing, and unauthorized access. Security of the communication network must be ensured, as adversaries can"
+        ]
+      },
+      {
+        "term": "ddos",
+        "count": 7,
+        "snippets": [
+          "detection dataset designed to capture intricate attack patterns like distributed denial of service (DDoS), botnets, and advanced persistent threats (APT). These cyberthreats increasingly challenge both UA",
+          "se cyberthreats increasingly challenge both UA Vs and smart grids. In the context of smart grids, a DDoS attack can saturate communication links, obstructing energy distribution, like the potential for di",
+          "loyment of a network of compromised computers (botnets) to perform coordinated malicious activities DDoS Distributed denial of service attacks involve a network of compromised devices working together to",
+          "ervices on a target system SSH, DoS, heartbleed, web assaults, infiltration, botnet activities, and DDoS. It is worth mentioning that the dataset’ s producers believe that their collection meets 11 key cr",
+          "639801080116 Shiaeles, S. N., Katos, V ., Karakos, A. S., and Papadopoulos, B. K. (2012). Real time ddos detection using fuzzy estimators. Comput. and Secur. 31, 782–790. doi:10.1016/j.cose.2012.06.002 Sh",
+          "6.002 Shiaeles, S. N., and Papadaki, M. (2015). Fhsd: an improved ip spoof detection method for web ddos attacks. Comput. J. 58, 892–903. doi:10.1093/comjnl/bxu007 Shingate, K., Jagdale, K., and Dias, Y ."
+        ]
+      }
+    ]
+  },
+  {
+    "file": "Research Paper\\Drone 5.pdf",
+    "pages": 21,
+    "hits": [
+      {
+        "term": "uav",
+        "count": 5,
+        "snippets": [
+          "V ANT REVIEWS ,S URVEYS , AND TUTORIAL ARTICLES FOCUSED ON SECURITY AND PRIV ACY CONSIDERATIONS FOR UAVSI N B5G N ETWORKS . (√) INDICATES THAT THE TOPIC HAS BEEN ADDRESSED . (×) INDICATES THAT THE TOPIC",
+          "y contributions along with the organization of this review article are as follows: • An Overview of UAV Integration in B5G Networks ( in Section II): This section examines the use of UA Vs in B5G network",
+          "rcial applications to operate in B5G networks to their full potential securely. II. A N OVERVIEW OF UAV INTEGRATION IN B5G NETWORKS Integrating UA Vs into 5G and B5G networks has unveiled exciting opport",
+          "acy concerns arise due to the advanced capabilities of aerial surveillance and reconnaissance using UAVs[77]. B5G networks enable these UA Vs to gather highly detailed imagery and sensor data in real-tim",
+          "AND SOLUTIONS FOR UA Vs IN B5G NETWORKS 907 TABLE IV COMPARATIVE ANALYSIS OF SECURITY SOLUTIONS FOR UAV NETWORKS ,H IGHLIGHTING STRENGTHS ,W EAKNESSES , AND APPLICABLE SCENARIOS trust, and accountability"
+        ]
+      },
+      {
+        "term": "fanet",
+        "count": 1,
+        "snippets": [
+          "zhou, China, 2020, pp. 259–263. [89] A. Altaweel, H. Mukkath, and I. Kamel, “GPS spooﬁng attacks in FANETs: A systematic literature review,” IEEE Access , vol. 11, pp. 55233–55280, 2023. [90] A. Shaﬁque, A"
+        ]
+      },
+      {
+        "term": "ids",
+        "count": 4,
+        "snippets": [
+          "In contrast, SDN allows the dynamic and programmed conﬁguration and monitoring of networks, which aids in managing the entire UA V networks globally and holistically [20]. Through MEC, UA Vs with limite",
+          "e used to accuse people [31]. The absence of security measures such as intrusion detection systems (IDS), insufﬁ- cient onboard computation capabilities to perform complex cryptographic algorithms, conne",
+          "ation domains perspective. They comprehensively discussed emerging technologies such as BC, ML, and IDSs to address the security challenges of UA Vs. They concluded their article by discussing key resear",
+          "tential breaches [72], [73]. These security features include robust encryption mechanisms, advanced IDSs, and enhanced physical security measures to mitigate cyber and physical threats. In the subsection"
+        ]
+      },
+      {
+        "term": "intrusion",
+        "count": 5,
+        "snippets": [
+          "e, and send data that might be used to accuse people [31]. The absence of security measures such as intrusion detection systems (IDS), insufﬁ- cient onboard computation capabilities to perform complex cryptogr",
+          "may cause signiﬁcant malfunctions. To mitigate these threats, robust cybersecurity measures include intrusion detection systems, endpoint protection mechanisms, reg- ular security audits and updates, strict ac",
+          "of service (DoS) or distributed denial of ser- vice (DDoS). Redundancy, backup, load balancing, and intrusion detection/prevention systems can help maintain and resist attacks on the availability of highly cri",
+          "1% of processing power nodes, and scalability for block validation in large-scale communication. B. Intrusion Detection Mechanism Using AI To detect and mitigate cyber-physical threats, a hybrid approach consi",
+          "8152, 2019. [72] H. J. Hadi, Y . Cao, S. Li, Y . Hu, J. Wang, and S. Wang, “Real-time collaborative intrusion detection system in UA V networks using deep learning,” IEEE Internet Things J. , vol. 11, no. 20,"
+        ]
+      },
+      {
+        "term": "blockchain",
+        "count": 18,
+        "snippets": [
+          "5G networks. Based on these threats and requirements, solutions from physical layer security (PLS), blockchain (BC), federated learning (FL) and post-quantum cryptography (PQC) Received 4 June 2024; revised 9 O",
+          "arch directions are discussed in details as open research issues. Index Terms —AI/ML, B5G networks, blockchain, federated learning, security, physical layer security, privacy, post-quantum cryptography. I. I NT",
+          "from unautho- rized access, eavesdropping, and interception, safeguarding sensitive data. Moreover, blockchain (BC) enhances security by providing tamper-resistant data storage and transparent transaction veriﬁ",
+          "MANAGEMENT, VOL. 22, NO. 1, FEBRUARY 2025 potential for enhancing PLS for UA Vs in B5G networks. • Blockchain Technology (in Section V): In section V,w e discuss the role of BC in the security measures of UA V",
+          "unication,” IEEE Trans. Commun., vol. 69, no. 9, pp. 6185–6197, Sep. 2021. [117] S. Hafeez et al., “Blockchain-assisted UA V communication systems: A comprehensive survey,” IEEE Open J. Veh. Technol. ,v o l . 4",
+          "J. Veh. Technol. ,v o l . 4 , pp. 558–580, 2023. [118] R. M. Haris and S. Al-Maadeed, “Integrating blockchain technology in 5G enabled IoT: A review,” in Proc. IEEE Int. Conf. Inf. IoT Technol. (ICIoT), 2020,"
+        ]
+      },
+      {
+        "term": "authentication",
+        "count": 12,
+        "snippets": [
+          "acy research. This review also examines a variety of critical security technologies with a focus on authentication methods and BC-powered schemes. They highlighted the challenges of existing approaches and recommen",
+          "technologies like holo- graphic beamforming [66] and THz communication demands relentlessly robust authentication and encryption mechanisms to thwart unauthorized access and tampering. Metasurface- based communica",
+          "the UA V networks. Using BC, UA Vs can ensure transparent and immutable records of data exchanges, authentication events, and access permissions, while FL can be adopted to enables collaborative model training acr",
+          ", endpoint protection mechanisms, reg- ular security audits and updates, strict access controls and authentication mechanisms, etc. Secondly, poison- ing attacks, model inversion attacks, model extraction attacks,",
+          "elp maintain and resist attacks on the availability of highly critical information services [95]. – Authentication: This property allows a UA V to establish secure communication to verify the identity of users, UA",
+          "fy the identity of users, UA Vs, and ground stations to prevent unauthorized access to the network. Authentication can be used to identify UA Vs in ﬂight operations. A digital signature scheme is most commonly used"
+        ]
+      },
+      {
+        "term": "access control",
+        "count": 2,
+        "snippets": [
+          "on detection systems, endpoint protection mechanisms, reg- ular security audits and updates, strict access controls and authentication mechanisms, etc. Secondly, poison- ing attacks, model inversion attacks, model",
+          "can be accessible to authorized users and which should be restricted. Authorization is achieved by access control policies to track who has access to such resources. – Privacy Preservation: To protect users’ priva"
+        ]
+      },
+      {
+        "term": "smart contract",
+        "count": 2,
+        "snippets": [
+          "between the participating UA Vs in B5G networks by implementing a BC technology. In UA Vs, BC-based smart contracts have the ability to auto- mate and enforce agreements between UA Vs and service providers, ensurin",
+          "B5G networks include security vulnerabilities such as mishandled exceptions, reentrancy attacks on smart contracts and timestamp dependence [127]. Since a network requires high bandwidth resources to perform the c"
+        ]
+      },
+      {
+        "term": "jamming",
+        "count": 17,
+        "snippets": [
+          "d strategies for achieving secure UA V-ground communications against UA Vs’ malicious eavesdropping/jamming attacks. They discusses identiﬁcation and novel solutions for effectively addressing PHY security.",
+          "ing adversaries’ electromag- netic warfare capabilities can disrupt UA V communications remotely by jamming or disabling essential systems, challeng- ing operational resilience in contested environments. Fur",
+          "heir components. The physical domain threats also include shooting through destructive weapons, GPS jamming, or electromagnetic interference to disrupt UA V operations. The physical domain security attacks m",
+          "target the sensors and chips installed or attached to the UA Vs, leaving them prone to spooﬁng and jamming attacks [88]. In the GPS spooﬁng attack [89], the attacker broadcasts false GPS signals that mimic",
+          "nomously by radio signals and cyber- attacks. Therefore, an adversary can seize UA Vs physically by jamming control signals or by using physical equipment to get access to the data they hold or steal their s",
+          ".: SECURITY AND PRIV ACY ISSUES AND SOLUTIONS FOR UA Vs IN B5G NETWORKS 901 Fig. 4. Illustration of jamming attacks and eavesdropping to legitimate receivers for UA Vs in B5G networks. presence of eavesdropp"
+        ]
+      },
+      {
+        "term": "ddos",
+        "count": 1,
+        "snippets": [
+          "ns, even in the face of attacks such as denial of service (DoS) or distributed denial of ser- vice (DDoS). Redundancy, backup, load balancing, and intrusion detection/prevention systems can help maintain"
+        ]
+      }
+    ]
+  }
+]
